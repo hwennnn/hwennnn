@@ -6,7 +6,7 @@
 
 I’m a software engineer finishing up my CS degree at NUS. I’m into systems and agents.
 
-I build apps and tools for fun, which sometimes means spending a whole afternoon to save a few milliseconds.
+I build apps and tools for fun, which sometimes means spending a whole afternoon to shave off a few milliseconds.
 
 Most of my ideas live in my notes app. You’re looking at the ones that escaped :)
 
